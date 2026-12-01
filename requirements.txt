@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+seaborn
+phik
+jupyter
+python-dotenv
+psycopg2-binary
